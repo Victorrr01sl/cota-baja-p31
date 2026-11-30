@@ -84,9 +84,3 @@ Si todo está bien, aparece un mensaje de confirmación. Es solo una demostraci�
 ## Publicación
 
 La web está en GitHub Pages y se sirve desde la carpeta `docs` de la rama `main`. En esa carpeta está la compilación que genero con Vite y que subo al repositorio.
-
-## GitHub Pages
-
-El repositorio publica la rama `main` y la carpeta `/docs`. Esta selección se configura en **Settings → Pages → Deploy from a branch**.
-
-Después de modificar el proyecto, ejecuta `npm run build` y sube los cambios de `src/` y `docs/` al repositorio. GitHub Pages publicará la carpeta actualizada.
