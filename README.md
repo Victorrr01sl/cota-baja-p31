@@ -80,7 +80,3 @@ En móvil he puesto el resumen de la salida antes del formulario, para que se ve
 El formulario comprueba que estén rellenos los campos obligatorios, que el correo tenga un formato válido y que el número de personas sea un número entero mayor que cero.
 
 Si todo está bien, aparece un mensaje de confirmación. Es solo una demostración: no se hace ninguna reserva real ni se envían los datos a ningún servidor.
-
-## Publicación
-
-La web está en GitHub Pages y se sirve desde la carpeta `docs` de la rama `main`. En esa carpeta está la compilación que genero con Vite y que subo al repositorio.
